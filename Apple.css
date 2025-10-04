@@ -1,0 +1,329 @@
+@font-face {
+    font-family: nikk;
+    src: url(./sf-pro-text_semibold.woff2);
+}
+
+@font-face {
+    font-family: regular;
+    src: url(./sf-pro-display_regular\ \(1\).woff2);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(99, 94, 94, 0.484);
+    gap: 20px;
+}
+
+#Nav{
+
+    width: 100%;
+    height: 40px;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding-left: 300px;
+    padding-right: 300px;
+    color: white;
+    gap: 20px;
+    position: fixed;
+    
+    
+}
+
+#Nav a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-weight: 500;
+    font-size: 17px;
+} 
+
+#centre{
+    height: 80%;
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_large_2x.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: white;
+}
+
+.headline{
+    font-size: 50px;
+    padding-top: 40px;
+    font-weight: 800;
+    font-family: nikk;
+}
+
+.subhead{
+    font-size: 20px;
+    padding: 10px;
+    font-family: nikk;
+}
+
+#links{
+
+    padding: 10px;
+    margin-left: 10px;
+    margin-right: 20px;
+    background: transparent;
+}
+
+#links1{
+
+    padding: 10px;
+    margin-left: 10px;
+    margin-right: 20px;
+    background: transparent;
+}
+
+
+
+#centre1{
+    height: 80%;
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_mediumtall_2x.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: white;
+}
+
+
+.headline1{
+    font-size: 50px;
+    padding-top: 40px;
+    font-weight: 800;
+    font-family: nikk;
+    color: black;
+}
+
+.subhead1{
+    font-size: 20px;
+    padding: 10px;
+    font-family: nikk;
+    color: black;
+}
+
+
+
+#centre1>h5{
+    font-size: 20px;
+    color: black;
+    font-weight: 100;
+    opacity: 0.8;
+}
+
+#head>h5{
+    color: black;
+    font-size: 20px;
+    font-family: regular;
+    font-weight: 100;
+    gap: 20px;
+    opacity: 0.7;
+    line-height: 20px;
+}
+
+
+#item34{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 5px;
+}
+
+.box1{
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/iphone-17/promo_iphone_17__bhofuohbsu3m_medium_2x.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgb(245, 245, 247);
+    background-size: 70%;
+    height: 580px;
+    width: 50%;
+}
+
+.detail1{
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.detail1 h3{
+    color: black;
+    font-family: nikk;
+    font-size: 35px;
+}
+
+.detail1 h5{
+    color: black;
+    font-family: regular;
+    font-size: 20px;
+    opacity: 0.7;
+}
+
+.buttons{
+    font-size: 20px;
+    gap: 20px;
+    display: flex;
+}
+
+.learnMorebtn{
+    background-color: #2997ff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-family: regular;
+
+}
+
+.buyButton{
+    background: transparent;
+    color: rgb(56, 130, 249);
+    border: 2px solid rgb(56, 130, 249);
+    padding: 10px 20px;
+    font-family: regular;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.buyButton:hover{
+    background-color: rgb(56, 130, 249);
+    color: white;
+}
+
+.box2{
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/airpods-pro-3/promo_airpodspro_3__f6xmza7bglei_large_2x.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgb(245, 245, 247);
+    background-size: 100%;
+    height: 580px;
+    width: 50%;
+}
+
+#item34{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 5px;
+}
+
+.box3{
+    background-image: url(https://www.apple.com/in/home/images/promos/apple-watch-series-11/promo_apple_watch_series_11__b63hxviqvonm_large_2x.jpg);
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: 170%;
+    background-color: rgb(245, 245, 247);
+    height: 580px;
+    width: 50%;
+    font-family: nikk;
+}
+
+.detail2{
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+span{
+    font-family: regular;
+    opacity: 0.5;
+    color: #666161;
+}
+
+.detail2 h3{
+    font-size: 35px;
+    gap: 20px;
+    font-family: nikk;
+}
+
+.detail2 h5{
+    font-size: 20px;
+    font-family: regular;
+    opacity: 0.5;
+}
+
+.box4{
+    background-image: url(https://www.apple.com/in/home/images/promos/apple-watch-se-3/promo_apple_watch_se_3__fz5y29qx5mmy_large_2x.jpg);
+    background-size: 180%;
+    background-position: center;
+    height: 580px;
+    width: 50%;
+    padding-top: 350px;
+    font-family: regular;
+}
+
+.box5{
+    background-image: url(https://www.apple.com/in/home/images/promos/apple-watch-ultra-3/promo_apple_watch_ultra3__bwvslhbxx99e_large_2x.jpg);
+    background-size: 180%;
+    background-position: center;
+    height: 580px;
+    width: 50%;
+    font-family: regular;
+    
+}
+
+
+.box6{
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/iphone-tradein/promo_iphone_tradein__bugw15ka691e_large_2x.jpg);
+    background-size: 180%;
+    background-position: center;
+    height: 580px;
+    width: 50%;
+    font-family: nikk;
+    text-align: center;
+    color: white;
+}
+
+.detail3{
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+.detail3 h3{
+    font-size: 35px;
+    color: white;
+    font-family: nikk;
+    gap: 20px;
+}
+
+.detail3 h5{
+    font-size: 20px;
+    font-family: regular;
+    color: white;
+}
+
+.get-estimate{
+    padding: 10px 15px;
+    border: 2px solid rgb(56, 130, 249);
+    border-radius: 50px;
+    background-color: #2997ff;
+    color: white;
+}
